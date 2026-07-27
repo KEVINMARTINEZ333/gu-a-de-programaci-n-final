@@ -1,0 +1,32 @@
+Algoritmo  Notas_Académicas
+	Repetir
+		
+		Escribir "digite la nota" 
+		Leer nota 
+		
+		si nota < 0 o nota > 5 Entonces
+			Escribir "error"
+			
+		SiNo
+			acomu = acomu + nota
+			si nota >= 3 Entonces
+				aprob = aprob + 1
+				SiNo
+				desapro = desapro + 1 
+			FinSi
+		FinSi
+		Escribir "desea continuar? (1 = si 0 = no) "
+		leer continuar
+	Hasta Que continuar = 0
+	
+	Escribir "=== RESULTADOS FINALES ==="
+	
+	totales = aprob + desapro
+	prom = acomu / totales
+	porcapro = aprob * 100 / totales
+	
+	Escribir  "total de estudiantes evaluados: ", totales
+	Escribir  "porcentaje de aprovados: ", porcapro
+	Escribir  " nota promedio del grupo: ", prom
+	
+FinAlgoritmo
