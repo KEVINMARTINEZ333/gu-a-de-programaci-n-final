@@ -1,0 +1,32 @@
+Algoritmo ControlInventario
+
+	Escribir "Ingrese el Stock Inicial existente:"
+	Leer stock
+	
+	Si stock <= 0 Entonces
+		Escribir "El stock inicial debe ser mayor a 0."
+	Sino
+		
+		Repetir
+			Escribir "Stock actual: ", stock, " | Ingrese cantidad a retirar (0 para salir):"
+			Leer retiro
+			
+			Si retiro > 0 Entonces
+				Si retiro > stock Entonces
+					Escribir "Stock insuficiente. Disponible: ", stock, " unidades."
+				Sino
+					stock <- stock - retiro
+					Escribir " Transacción exitosa. Nuevo saldo: ", stock, " unidades."
+				FinSi
+			FinSi
+			
+		Hasta Que stock = 0 O retiro = 0
+		
+		
+		Si stock = 0 Entonces
+			Escribir "?? El stock ha llegado a 0. Fin de los retiros."
+		Sino
+			Escribir "Operación finalizada por el operador."
+		FinSi
+	FinSi
+FinAlgoritmo
