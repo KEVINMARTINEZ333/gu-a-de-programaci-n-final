@@ -1,0 +1,26 @@
+Algoritmo Sistema_de_facturación_y_liquidación_de_impuestos
+	repetir
+		
+		Escribir  "digite el precio unitario del producto"
+		leer precio
+		Escribir "digite la cantidad"
+		Leer cantidad
+		
+		subtotal = precio * cantidad
+		
+		acum = acum + subtotal
+		
+		si subtotal >= 100000 Entonces
+			descuento = subtotal * 10/100
+			Escribir "DESCUENTO!!" ,descuento 
+			
+		FinSi
+		
+	hasta que precio = 0 
+	
+	IVA = acum * 19/100
+	Escribir "valor con iva = ", IVA
+	totalpagar = acum + IVA
+	Escribir "total a pagar = ", totalpagar
+	
+FinAlgoritmo
